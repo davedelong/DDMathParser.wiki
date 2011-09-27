@@ -6,7 +6,7 @@ Thus, `DDMathParser`.  It is written to be identical to `NSExpression` in all th
 
 ## Basic Stuff
 
-- [Adding DDMathParser to your project](Adding-DDMathParser-to-your-project)
+- [[Adding DDMathParser to your project]]
 - [Operators](Operators)
 - [Built-in Functions](Built-in-Functions)
 - [Usage](Usage)
