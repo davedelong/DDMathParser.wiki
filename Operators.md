@@ -3,7 +3,7 @@
 - `+` - [addition](http://en.wikipedia.org/wiki/Addition) (also as a unary plus)
 - `-` - [subtraction](http://en.wikipedia.org/wiki/Subtraction) (also [negation](http://en.wikipedia.org/wiki/Negation))
 - `*` (or `x`) - [multiplication](http://en.wikipedia.org/wiki/Multiplication)
-- `/` - [division](http://en.wikipedia.org/wiki/Division_(mathematics) )
+- `/` - [division](http://en.wikipedia.org/wiki/Divided)
 - `%` - [modulus](http://en.wikipedia.org/wiki/Modulo_operation)
 - `!` - [factorial](http://en.wikipedia.org/wiki/Factorial)
 - `**` - [exponentiation](http://en.wikipedia.org/wiki/Exponentiation)
