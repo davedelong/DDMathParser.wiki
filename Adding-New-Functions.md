@@ -1,4 +1,4 @@
-Registering new functions is easy.  You just need a block, a name, and the number of arguments the function accepts.  So for example:
+Registering new functions is easy.  You just need a block and a string.  So for example:
 
     DDMathFunction function = ^ DDExpression* (NSArray *args, NSDictionary *variables, DDMathEvaluator *evaluator, NSError **error) {
       if ([args count] != 1) {
