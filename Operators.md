@@ -1,0 +1,15 @@
+`DDMathEvaluator` recognizes all common mathematical operators:
+
+- `+` - [addition](http://en.wikipedia.org/wiki/Addition) (also as a unary plus)
+- `-` - [subtraction](http://en.wikipedia.org/wiki/Subtraction) (also [negation](http://en.wikipedia.org/wiki/Negation))
+- `*` (or `x`) - [multiplication](http://en.wikipedia.org/wiki/Multiplication)
+- `/` - [division](http://en.wikipedia.org/wiki/Division_(mathematics))
+- `%` - [modulus](http://en.wikipedia.org/wiki/Modulo_operation)
+- `!` - [factorial](http://en.wikipedia.org/wiki/Factorial)
+- `**` - [exponentiation](http://en.wikipedia.org/wiki/Exponentiation)
+- `&` - [bitwise and](http://en.wikipedia.org/wiki/Bitwise_operation#AND)
+- `|` - [bitwise or](http://en.wikipedia.org/wiki/Bitwise_operation#OR)
+- `^` - [bitwise xor](http://en.wikipedia.org/wiki/Bitwise_operation#XOR)
+- `~` - [bitwise not](http://en.wikipedia.org/wiki/Bitwise_operation#NOT)
+- `<<` - [bitwise left shift](http://en.wikipedia.org/wiki/Bitwise_operation#Shifts_in_C.2C_C.2B.2B.2C_C.23)
+- `>>` - [bitwise right shift](http://en.wikipedia.org/wiki/Bitwise_operation#Shifts_in_C.2C_C.2B.2B.2C_C.23)
