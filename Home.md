@@ -11,11 +11,11 @@ Thus, `DDMathParser`.  It is written to be identical to `NSExpression` in all th
 - [Built-in Functions](Built-in-Functions)
 - [Usage](Usage)
 - [Variables](Variables)
+- [Argumentless Functions](Argumentless-Functions)
 
 ## Advanced Stuff
 
 - [Adding New Functions](Adding-New-Functions)
-- [Argumentless Functions](Argumentless-Functions)
 - [Implicit Multiplication](Implicit-Multiplication)
 - [Operator Associativity](Operator-Associativity)
 - [Rewriting Expressions](Rewriting-Expressions)
