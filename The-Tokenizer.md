@@ -29,9 +29,19 @@ The exception to this are three special functions that are special cased in thei
 
 ## Variables
 
-Variables follow the same rules as functions, except that they must be prefixed with a "`$`" character.  Thus, the following are all legal variable names:
+[[Variables]] follow the same rules as functions, except that they must be prefixed with a "`$`" character.  Thus, the following are all legal variable names:
 
 - `$a`
 - `$_`
 - `$0xdeadbeef`
 - `$π`
+
+## Operators
+
+[[Operators]] are all other characters in the string.  With three exceptions, they are all single characters.  The three exceptions are "`**`", "`<<`", and "`>>`".
+
+Parentheses are parsed as operator tokens, even though they are not listed as part of the built-in operators.  Parentheses used to denote order of operations and functions arguments are eliminated during [[term grouping]].
+
+## Regarding Whitespace
+
+Until recently, whitespace was ignored when tokenizing strings.  This meant that "`3 4`" was the same as "`34`".  However, whitespace is now seen as a *logical break* in the token stream.  Now, "`3 4`" will be parsed as the `3` token followed by the `4` token.  And because of the logic in recognizing [[implicit multiplication]], a multiplication operator will be injected into the stream.  Now, "`3 4`" is recognized as "`3*4`", or `12`.
