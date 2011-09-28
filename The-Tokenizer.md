@@ -21,3 +21,17 @@ Should that be parsed as the maximum of three numbers (`1`, `2`, and `3`), or th
 
 ## Functions
 
+Function tokens are strictly the *name* of a function.  For example, given the string "`sin(0)`", the extracted function token is "`sin`".
+
+Functions can contain letters (upper and lowercase), decimal digits, and underscores.
+
+The exception to this are three special functions that are special cased in their recognition: "`π`", "`Φ`", and "`τ`".  These correspond to the mathematical costants of [pi](), [phi](), and [tau](), respectively.
+
+## Variables
+
+Variables follow the same rules as functions, except that they must be prefixed with a "`$`" character.  Thus, the following are all legal variable names:
+
+- `$a`
+- `$_`
+- `$0xdeadbeef`
+- `$π`
