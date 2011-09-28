@@ -25,7 +25,7 @@ Function tokens are strictly the *name* of a function.  For example, given the s
 
 Functions can contain letters (upper and lowercase), decimal digits, and underscores.
 
-The exception to this are three special functions that are special cased in their recognition: "`π`", "`Φ`", and "`τ`".  These correspond to the mathematical costants of [pi](), [phi](), and [tau](), respectively.
+The exception to this are three special functions that are special cased in their recognition: "`π`", "`Φ`", and "`τ`".  These correspond to the mathematical costants of [pi](http://en.wikipedia.org/wiki/Pi), [phi](http://en.wikipedia.org/wiki/Golden_ratio), and [tau](http://en.wikipedia.org/wiki/Tau_(2π)), respectively.
 
 ## Variables
 
