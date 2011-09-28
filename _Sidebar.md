@@ -16,5 +16,5 @@
 
 **Internals**
 
-- [[The Tokenizer]]
+- [[Tokenizing]]
 - [[Term Grouping]]
