@@ -18,3 +18,4 @@
 
 - [[Tokenizing]]
 - [[Term Grouping]]
+- [[Term Resolution]]
