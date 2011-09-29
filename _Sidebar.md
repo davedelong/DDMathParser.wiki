@@ -7,12 +7,12 @@
 - [[Built-in Functions]]
 - [[Usage]]
 - [[Variables]]
-- [[Argumentless Functions]]
 
 **Advanced Stuff**
 
 - [[Adding New Functions]]
 - [[Implicit Multiplication]]
+- [[Argumentless Functions]]
 - [[Operator Associativity]]
 - [[Rewriting Expressions]]
 
@@ -22,3 +22,4 @@
 - [[Term Grouping]]
 - [[Term Resolution]]
 - [[Term Conversion]]
+- [[Evaluating Expressions|The Math Evaluator]]
