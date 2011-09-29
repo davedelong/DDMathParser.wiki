@@ -1,4 +1,4 @@
-[[DDMathParser|Home]]
+[[**DDMathParser**|Home]]
 
 **Basic Stuff**
 
