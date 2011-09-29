@@ -14,6 +14,7 @@
 - [[Implicit Multiplication]]
 - [[Argumentless Functions]]
 - [[Operator Associativity]]
+- [[Operator Precedence]]
 - [[Rewriting Expressions]]
 
 **Internals**
