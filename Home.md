@@ -3,19 +3,3 @@ You have an `NSString`.  You want an `NSNumber`.  Previously, you would have to 
 You could also have used [`GCMathParser`](http://apptree.net/parser.htm).  This, however, isn't extensible at all.  So if you really need `stddev()` or `nthroot()` functions, you're out of luck.
 
 Thus, `DDMathParser`.  It is written to be identical to `NSExpression` in all the ways that matter, but with the major addition that you can define new functions as you need.
-
-## Basic Stuff
-
-- [[Adding DDMathParser to your project]]
-- [[Operators]]
-- [[Built-in Functions]]
-- [[Usage]]
-- [[Variables]]
-- [[Argumentless Functions]]
-
-## Advanced Stuff
-
-- [[Adding New Functions]]
-- [[Implicit Multiplication]]
-- [[Operator Associativity]]
-- [[Rewriting Expressions]]

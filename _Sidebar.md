@@ -1,7 +1,9 @@
+[[DDMathParser|Home]]
+
 **Basic Stuff**
 
 - [[Adding DDMathParser to your project]]
-- [[Operators]]
+- [[Built-in Operators|Operators]]
 - [[Built-in Functions]]
 - [[Usage]]
 - [[Variables]]
