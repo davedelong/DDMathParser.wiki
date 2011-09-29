@@ -19,3 +19,4 @@
 - [[Tokenizing]]
 - [[Term Grouping]]
 - [[Term Resolution]]
+- [[Term Conversion]]
