@@ -24,3 +24,4 @@
 - [[Term Resolution]]
 - [[Term Conversion]]
 - [[Evaluating Expressions|The Math Evaluator]]
+- [[Rewrite Rules]]

@@ -1,4 +1,4 @@
-In addition to the functions defined by [the built-in operators](Operators), the following functions are available:
+In addition to the functions defined by [[the built-in operators|Operators]], the following functions are available:
 
 Functions that take > 1 parameter
 

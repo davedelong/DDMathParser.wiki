@@ -14,6 +14,6 @@ Registering new functions is easy.  You just need a block and a string.  So for 
     
 You may unregister any functions you have added this way.  You cannot unregister built-in functions, nor can they be overridden.
     
-Function names must begin with a letter, can contain letters and digits, and are case-insensitive.  (`mUlTiPlYbY42` is the same as `multiplyby42`)
+Function names can consist of letters, digits, or underscores, but cannot be composed solely of digits (otherwise they'd be interpreted as numbers).  They are case-insensitive.  (`mUlTiPlYbY42` is the same as `multiplyby42`)
 
 Functions are registered with a specific instance of `DDMathEvaluator`.  The simplest approach is to register everything with the shared instance (`[DDMathEvaluator sharedMathEvaluator]`).  However, should you only need certain functions available in certain contexts, you can allocate and initialize any number of `DDMathEvaluator` objects.  All math evaluators recognize the built-in functions.

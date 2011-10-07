@@ -7,7 +7,7 @@ There are several ways to evaluate strings, depending on how much customization 
 
     NSLog(@"%@", [@"1 + 2" numberByEvaluatingString]);
     
-Useful for the simplest evaluations (ie, no variables).  Uses the `[DDMathEvaluator sharedMathEvaluator]` and all functions registered with it.
+Useful for the simplest evaluations (ie, no [[variables]]).  Uses the `[DDMathEvaluator sharedMathEvaluator]` and all functions registered with it.
 
 ### NSString with substitutions
 
@@ -30,14 +30,14 @@ Useful for specifying variable substitutions.  Uses the default `[DDMathEvaluato
 	
 Useful for specifying variable substitutions or a custom evaluator.
 
-### DDMathEvaluator
+### [[DDMathEvaluator|The Math Evaluator]]
 
     DDMathEvaluator *eval = [DDMathEvaluator sharedMathEvaluator];
     NSLog(@"%@", [eval evaluateString:@"1 + 2" withSubstitutions:nil]);
     
 Useful for specifying variable substitutions or a custom evaluator.
 
-### DDParser
+### [[DDParser|Term Grouping]]
 
     NSError *error = nil;
     DDParser *parser = [DDParser parserWithString:@"1 + 2" error:&error];
@@ -46,7 +46,7 @@ Useful for specifying variable substitutions or a custom evaluator.
     
 Useful for specifying a custom parser or custom operator associativities, specifying variables, or specifying a custom evaluator.
 
-### DDMathStringTokenizer
+### [[DDMathStringTokenizer|Tokenizing]]
 
     NSError *error = nil;
     DDMathStringTokenizer *t = [DDMathStringTokenizer tokenizerWithString:@"1 + 2" error:&error];

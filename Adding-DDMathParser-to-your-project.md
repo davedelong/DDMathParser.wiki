@@ -12,3 +12,7 @@ Alternatively, you can add DDMathParser as a submodule to your git repository, w
 ### Memory management modes
 
 `DDMathParser` is compatible with all memory management models (MRC, ARC, and GC) from a single code base.  It is unnecessary to use the ARC migration tool.
+
+### Compilers
+
+`DDMathParser` has been tested with the latest versions of the LLVM-GCC and Clang compilers.
