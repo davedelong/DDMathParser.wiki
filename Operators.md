@@ -20,12 +20,12 @@ DDMathParser recognizes all common mathematical operators:
     <td>subtraction and negation</td>
 </tr>
 <tr>
-    <td><code>*</code></td>
+    <td><code>*</code>&nbsp;and&nbsp;<code>&times;</code></td>
     <td><code>multiply</code></td>
     <td>multiplication</td>
 </tr>
 <tr>
-    <td><code>/</code></td>
+    <td><code>/</code>&nbsp;and&nbsp;<code>&divide;</code></td>
     <td><code>divide</code></td>
     <td>division</td>
 </tr>
