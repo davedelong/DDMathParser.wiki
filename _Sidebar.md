@@ -17,7 +17,7 @@
 - [[Operator Precedence]]
 - [[Rewriting Expressions]]
 
-**Internals**
+**Internal Stuff**
 
 - [[Tokenizing]]
 - [[Term Grouping]]
@@ -25,3 +25,4 @@
 - [[Term Conversion]]
 - [[Evaluating Expressions|The Math Evaluator]]
 - [[Rewrite Rules]]
+- [[Adding Operators]]
