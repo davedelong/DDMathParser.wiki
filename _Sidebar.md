@@ -14,7 +14,6 @@
 - [[Implicit Multiplication]]
 - [[Argumentless Functions]]
 - [[Operator Associativity]]
-- [[Operator Precedence]]
 - [[Rewriting Expressions]]
 
 **Internal Stuff**
@@ -25,4 +24,5 @@
 - [[Term Conversion]]
 - [[Evaluating Expressions|The Math Evaluator]]
 - [[Rewrite Rules]]
-- [[Adding Operators]]
+- [[Operator Precedence]]
+- [[Adding New Operators]]

@@ -22,7 +22,7 @@ The parameters are:
 - the function to which the operator evaluates
 - the string by which to recognize the operator
 - the arity of the operator (if it's unary versus binary)
-- the precedence
+- the [[precedence|Operator Precedence]]
 - the associativity of the operator (left versus right)
 
 The combination of the token and the function are enough to uniquely identify an operator.  For example, two operators use the `!` token, but have different functions (`factorial` and `l_not`).  Similarly, two operators may have the same function (`divide`), but will have different tokens (`/` and <code>&divide;</code>).
