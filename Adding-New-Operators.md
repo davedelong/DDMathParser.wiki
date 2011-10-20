@@ -35,4 +35,4 @@ If the token happens to be the same as another operator, it's possible that you'
 
 ## Defining the function
 
-Finally, the evaluator needs to know what to do when it's supposed to evaluate your operator.  You previously chose a function name that will be used in evaluation.  Now we define it.  This is done by adding a new class method to the `_DDFunctionUtilities` class.  The name of the method should be `+fooFunction`, where `foo` is the name of your operator's function.  Then simply define a method body that [[returns the appropriate `DDMathFunction` block|Adding New Functions]].
+Finally, the evaluator needs to know what to do when it's supposed to evaluate your operator.  You previously chose a function name that will be used in evaluation.  Now we define it.  This is done by adding a new class method to the `_DDFunctionUtilities` class.  The name of the method should be `+fooFunction`, where `foo` is the name of your operator's function.  Then simply define a method body that [[returns the appropriate <code>DDMathFunction</code> block|Adding New Functions]].
