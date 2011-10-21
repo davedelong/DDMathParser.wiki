@@ -45,6 +45,11 @@ DDMathParser recognizes all common mathematical operators:
     <td>exponentiation</td>
 </tr>
 <tr>
+    <td><code>º</code> or <code>&deg;</code></td>
+    <td><code>dtor</code></td>
+    <td>converts the value to radians</td>
+</tr>
+<tr>
     <th colspan=3 align="center">Bitwise Operators</th>
 </tr>
 <tr>
@@ -131,6 +136,10 @@ DDMathParser recognizes all common mathematical operators:
 </table>
 
 ## Considerations
+
+### The Degree Operator
+
+The degree operator (<code>&deg;</code>) is interesting.  Because all of the trigonometric functions require their parameters to be passed in radians, the degree operator will convert its operand into radians.  Thus, <code>45&deg;</code> is equivalent to `dtor(45)`.
 
 ### Logical Values
 
