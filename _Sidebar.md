@@ -3,6 +3,7 @@
 **Basic Stuff**
 
 - [[Adding DDMathParser to your project]]
+- [[Apps Using DDMathParser|Apps]]
 - [[Built-in Operators|Operators]]
 - [[Built-in Functions]]
 - [[Usage]]

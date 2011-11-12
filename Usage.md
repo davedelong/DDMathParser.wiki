@@ -44,7 +44,7 @@ Useful for specifying variable substitutions or a custom evaluator.
     DDExpression *e = [parser parsedExpressionWithError:&error];
     NSLog(@"%@", [e evaluateWithSubstitutions:nil evaluator:nil error:&error]);
     
-Useful for specifying a custom parser or custom operator associativities, specifying variables, or specifying a custom evaluator.
+Useful for specifying a custom parser, specifying variables, or specifying a custom evaluator.
 
 ### [[DDMathStringTokenizer|Tokenizing]]
 
@@ -54,4 +54,4 @@ Useful for specifying a custom parser or custom operator associativities, specif
     DDExpression *e = [parser parsedExpressionWithError:&error];
     NSLog(@"%@", [e evaluateWithSubstitutions:nil evaluator:nil error:&error]);
     
-Useful for specifying a custom tokenizer.
+Useful for specifying a custom tokenizer or custom operator associativities.

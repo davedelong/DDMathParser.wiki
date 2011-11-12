@@ -1,6 +1,6 @@
-The parser recognizes implicit multiplication.  For example, we can write `3(4)` and understand that the answer should be `12`.  Implicit multiplication is applied when a number, variable, or closing parenthesis are followed by either a number, variable, function, or opening parenthesis.
+The parser recognizes implicit multiplication.  For example, we can write `3(4)` and understand that the answer should be `12`.
 
-Implicit multiplication is quite simple to recognize.  We only need 2 tokens in order to recognize it:
+We only need 2 tokens in order to recognize that two things are being implicitly multiplied:
 
 <table>
 <tr>
@@ -58,4 +58,4 @@ Thus, a multiplier is inserted in conjunction with operators if:
 
 ## Functions and Implicit multiplication
 
-A multiplier token is never inserted after a function token, because the rules of [[argumentless functions]] make that it impossible for a function token to be followed by anything other than an opening parenthesis (an operator).
+A multiplier token is never inserted after a function token, because the rules of [[argumentless functions]] make it impossible for a function token to be followed by anything other than an opening parenthesis (an operator).

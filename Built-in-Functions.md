@@ -57,4 +57,4 @@ Functions can also have aliases.  For example, the following are equivalent:
   
 You can create your own aliases as well.  If "`hacoversin`" is too long to type for you, feel free to do:
 
-    [[DDMathEvaluator sharedMathEvaluator] addAlias:@"hcvsin" forFunctionName:@"hacoversin"];
+    [[DDMathEvaluator sharedMathEvaluator] addAlias:@"hcvs" forFunctionName:@"hacoversin"];
