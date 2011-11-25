@@ -15,7 +15,7 @@ DDMathParser recognizes all common mathematical operators:
     <td>addition and unary positive</td>
 </tr>
 <tr>
-    <td><code>-</code></td>
+    <td><code>-</code>&nbsp;and&nbsp;<code>&minus;</code></td>
     <td><code>subtract</code>&nbsp;and&nbsp;<code>negate</code></td>
     <td>subtraction and negation</td>
 </tr>
