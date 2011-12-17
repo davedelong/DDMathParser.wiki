@@ -31,8 +31,8 @@ DDMathParser recognizes all common mathematical operators:
 </tr>
 <tr>
     <td><code>%</code></td>
-    <td><code>mod</code></td>
-    <td>modulus</td>
+    <td><code>mod</code>&nbsp;or&nbsp;<code>percent</code></td>
+    <td>modulus or a percentage of a value</td>
 </tr>
 <tr>
     <td><code>!</code></td>
@@ -140,6 +140,42 @@ DDMathParser recognizes all common mathematical operators:
 ### The Degree Operator
 
 The degree operator (<code>&deg;</code>) is interesting.  Because all of the trigonometric functions require their parameters to be passed in radians, the degree operator will convert its operand into radians.  Thus, <code>45&deg;</code> is equivalent to `dtor(45)`.
+
+### The `%` Sign
+
+The `%` sign is usually interpreted as the [modulo operator](http://en.wikipedia.org/wiki/Modulo_operation).  However, `DDMathParser.h` defines a *compile-time* switch (`DD_INTERPRET_PERCENT_SIGN_AS_MOD`) that allows you to change it to be interpreted as a percentage.
+
+When the percent sign is interpreted as modulo, then:
+
+    10 % 3
+    
+... evaluates to `1` (the remainder after 10 is divided by 3).  However, if you flip the switch to make the `%` sign be a percentage, then you can now do:
+
+    250 + 10%
+    
+There are some significant limitations to how the percent sign can be used:
+
+- the percent expression (ex: the "`10%`" above) *must* be the right-hand term of a binary expression
+- the parent binary expression *must* correspond to one of the built-in operators
+- the percentage is taken on the result of the left-hand term of the binary expression
+
+Thus, if you have the string:
+
+    1 + 2 + 3 + 4 + 10%
+    
+This will be parsed as:
+
+    add(add(add(add(1,2),3),4),percent(10))
+    
+When evaluated, the "`10%`" will be bound to the result of "`1 + 2 + 3 + 4`" (= "`10`"), resulting in an overall evaluation of "`11`".  Of course, you can always use parentheses to limit the evaluation scope:
+
+    1 + 2 + 3 + (4 + 10%) = 10.4
+    
+If you choose to interpret the percent sign as the modulo operator, you can still request a percentage by using the function name directly:
+
+    (10 % 3) + percent(50) = 1.5
+    
+The question arises: why are these mutually exclusive?  It's because of a limitation in the design of the tokenizer.  When an operator is encountered that is ambiguous (ex: `!` can be both `factorial` and `logical not`), it is disambiguated exclusively by the token that precedes it.  Since both `modulo` and `percent` are preceded by identical things (usually a number), there's currently no way to disambiguate whether `%` refers to a modulo operation or a percent operation.  Therefore, the distinction must be made at compile-time.
 
 ### Logical Values
 
