@@ -15,17 +15,17 @@ DDMathParser recognizes all common mathematical operators:
     <td>addition and unary positive</td>
 </tr>
 <tr>
-    <td><code>-</code>&nbsp;and&nbsp;<code>&minus;</code></td>
+    <td><code>-</code>&nbsp;or&nbsp;<code>&minus;</code></td>
     <td><code>subtract</code>&nbsp;and&nbsp;<code>negate</code></td>
     <td>subtraction and negation</td>
 </tr>
 <tr>
-    <td><code>*</code>&nbsp;and&nbsp;<code>&times;</code></td>
+    <td><code>*</code>&nbsp;or&nbsp;<code>&times;</code></td>
     <td><code>multiply</code></td>
     <td>multiplication</td>
 </tr>
 <tr>
-    <td><code>/</code>&nbsp;and&nbsp;<code>&divide;</code></td>
+    <td><code>/</code>&nbsp;or&nbsp;<code>&divide;</code></td>
     <td><code>divide</code></td>
     <td>division</td>
 </tr>
@@ -45,7 +45,7 @@ DDMathParser recognizes all common mathematical operators:
     <td>exponentiation</td>
 </tr>
 <tr>
-    <td><code>º</code> or <code>&deg;</code></td>
+    <td><code>º</code>&nbsp;or&nbsp;<code>&deg;</code></td>
     <td><code>dtor</code></td>
     <td>converts the value to radians</td>
 </tr>
@@ -153,24 +153,10 @@ When the percent sign is interpreted as modulo, then:
 
     250 + 10%
     
-There are some significant limitations to how the percent sign can be used:
+By default, `%` is usually shorthand for "`/100`".  In other words, `42%` becomes `42/100`, or `0.42`.
 
-- the percent expression (ex: the "`10%`" above) *must* be the right-hand term of a binary expression
-- the parent binary expression *must* correspond to one of the built-in operators
-- the percentage is taken on the result of the left-hand term of the binary expression
+However, if the `%` term is the right hand sign of either a subtraction or addition operation (such as in "`250 + 10%`"), then the percent is evaluated as a percentage of the left-hand side (i.e. "250 plus 10% of 250").
 
-Thus, if you have the string:
-
-    1 + 2 + 3 + 4 + 10%
-    
-This will be parsed as:
-
-    add(add(add(add(1,2),3),4),percent(10))
-    
-When evaluated, the "`10%`" will be bound to the result of "`1 + 2 + 3 + 4`" (= "`10`"), resulting in an overall evaluation of "`11`".  Of course, you can always use parentheses to limit the evaluation scope:
-
-    1 + 2 + 3 + (4 + 10%) = 10.4
-    
 If you choose to interpret the percent sign as the modulo operator, you can still request a percentage by using the function name directly:
 
     (10 % 3) + percent(50) = 1.5
