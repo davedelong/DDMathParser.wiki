@@ -35,7 +35,7 @@ Useful for specifying variable substitutions or a custom evaluator.
     DDMathEvaluator *eval = [DDMathEvaluator sharedMathEvaluator];
     NSLog(@"%@", [eval evaluateString:@"1 + 2" withSubstitutions:nil]);
     
-Useful for specifying variable substitutions or a custom evaluator.
+Useful for specifying variable substitutions, a custom evaluator, or changing the angle measurement mode.
 
 ### [[DDParser|Term Grouping]]
 
@@ -44,7 +44,7 @@ Useful for specifying variable substitutions or a custom evaluator.
     DDExpression *e = [parser parsedExpressionWithError:&error];
     NSLog(@"%@", [e evaluateWithSubstitutions:nil evaluator:nil error:&error]);
     
-Useful for specifying a custom parser, specifying variables, or specifying a custom evaluator.
+Useful for specifying a custom parser, specifying variables, specifying a custom evaluator, or changing the angle measurement mode.
 
 ### [[DDMathStringTokenizer|Tokenizing]]
 
