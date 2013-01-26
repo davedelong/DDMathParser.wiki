@@ -6,8 +6,8 @@ Alternatively, you can add DDMathParser as a submodule to your git repository, w
 
 ### Supported OS versions:
 
-- iOS 4 and later
-- OS X 10.6 and later
+- iOS 5 and later
+- OS X 10.7 and later
 
 ### Memory management modes
 
@@ -15,4 +15,4 @@ Alternatively, you can add DDMathParser as a submodule to your git repository, w
 
 ### Compilers
 
-`DDMathParser` has been tested with the latest versions of the LLVM-GCC and Clang compilers.
+`DDMathParser` has been tested with the latest versions of the Clang compilers.  It no longer supports GCC.
