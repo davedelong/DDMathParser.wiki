@@ -3,12 +3,11 @@ The parser recognizes implicit multiplication.  For example, we can write `3(4)`
 We only need 2 tokens in order to recognize that two things are being implicitly multiplied:
 
 <table>
-<tr>
-    <th></th><th></th>
+<tr style="border-top: 0px">
+    <th colspan=2 rowspan=2 style="border:none"></th>
     <th colspan=4 align="center">Current Token</th>
 </tr>
 <tr>
-    <th></th><th></th>
     <th>Number</th>
     <th>Operator</th>
     <th>Variable</th>
