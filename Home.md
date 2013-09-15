@@ -1,5 +1,5 @@
-You have an `NSString`.  You want an `NSNumber`.  Previously, you would have to rely on [abusing `NSPredicate`](http://tumblr.com/xqopow93r) to turn your string into an `NSExpression` that you could then evaluate.  However, this has a major flaw:  extending it to support functions that aren't built-in to `NSExpression` provided for some awkward syntax.  So if you really need `sin()`, you have [to jump through some intricate hoops](http://tumblr.com/xqo1cbuceg) to get it.
+You have an `NSString`.  You want an `NSNumber`.  Previously, you could use `NSExpression` to evaluate the string for you.  However, this has a major flaw: extending it to support functions that aren't built-in to the parser requires for some awkward syntax.  So if you really need `sin()`, you have [to jump through some intricate hoops](http://tumblr.com/xqo1cbuceg) to get it.
 
-You could also have used [`GCMathParser`](http://apptree.net/parser.htm).  This, however, isn't extensible at all.  So if you really need `stddev()` or `nthroot()` functions, you're out of luck.
+You could use [`GCMathParser`](http://apptree.net/parser.htm).  This, however, isn't extensible at all.  So if you really need `stddev()` or `nthroot()` functions, you're out of luck (unless you want to figure out how to modify the grammar and re-generate the parser).
 
 Thus, `DDMathParser`.  It is written to be identical to `NSExpression` in all the ways that matter, but with the major addition that you can define new functions as you need.
