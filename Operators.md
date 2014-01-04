@@ -182,3 +182,13 @@ Otherwise it is treated as a factorial.  A `¬` token is always treated as a log
 ### Parentheses and Associativity
 
 For simplification in dealing with [[implicit multiplication]], an opening parenthesis is considered a right associative unary operator, and a closing parenthesis is considered a left associative unary operator.
+
+### Custom Operator Tokens
+
+You can define additional ways of recognizing built-in tokens by using a class method on `DDMathOperator`:
+
+	[DDMathOperator addTokens:@[@"or"] forOperatorFunction:DDOperatorLogicalOr];
+	[DDMathOperator addTokens:@[@"and"] forOperatorFunction:DDOperatorLogicalAnd];
+	[DDMathOperator addTokens:@[@"not"] forOperatorFunction:DDOperatorLogicalNot];
+	
+This would allow you to evaluate strings like `"$a or $b and not $c"`.  However, these additional tokens must follow the same rules as tokens defined for [[custom operators|Adding New Operators]].
