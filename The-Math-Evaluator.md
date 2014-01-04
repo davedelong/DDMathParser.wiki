@@ -6,7 +6,7 @@ Evaluating a number expression is trivial.  It simply returns the underlying `NS
 
 ## Evaluating variables
 
-Evaluating a variable is also relatively straight-forward.  First, the variable is looked up in the passed substitutions dictionary.  If no replacement is found, then an error is generated and evaluation aborts.
+Evaluating a variable is also relatively straight-forward.  First, the variable is looked up in the passed substitutions dictionary.  If the substitutions dictionary doesn't contain a match, then the expression consult's the math evaluator's [variable resolver](#variable-resolution) block.  If no replacement is available, then an error is generated and evaluation aborts.
 
 Otherwise, the object is examined:
 
@@ -17,16 +17,22 @@ Otherwise, the object is examined:
 
 ## Evaluating functions
 
-Evaluating a function is where the math evaluator is used.  The expression asks the evaluator for a `DDMathFunction` (a block) that matches the name of the function.  If no match is found, a failure method is invoked on the evaluator (`-functionExpressionFailedToResolve:error:`), which generates an error and aborts evaluation.
+Evaluating a function is where the math evaluator is used.  First, the math evaluator looks to see if the function is one of the built-in functions.  If it is, it invokes the default implementation.
 
-Otherwise, the `DDMathFunction` is invoked with four arguments:
+If the function is not one of the built-in functions, then the evaluator checks to see if a function has been registered for the defined name.  If it has, then that function is used.  If not, then the math evaluator attempts to resolve the function as a variable (if that property is enabled), which goes the the variable evaluation route, explained above.
+
+If a value still has not been obtained, the math evaluator attempts to consult the [function resolver](#function-resolution) to acquire a "just in time" function definition.
+
+Finally, if that fails, an error is generated and evaluation aborts.
+
+If a function definition is found, it is invoked with four arguments:
 
 1.  the array of `DDExpression` objects that are the arguments to the function
 2.  the substitution dictionary
 3.  the math evaluator
 4.  the `NSError**` (for reporting errors)
 
-The return value of the `DDMathFunction` should be another `DDExpression` object, although some leniency is allowed:  `NSNumbers` are returned directly and `NSStrings` are parsed and evaluated to extract a numerical value.
+The return value of the `DDMathFunction` is another `DDExpression` object, although some leniency is allowed:  `NSNumbers` are returned directly and `NSStrings` are parsed and evaluated to extract a numerical value.
 
 ## Angle Measurement Mode
 
@@ -60,7 +66,7 @@ According to the rules of [[argumentless functions|Argumentless Functions]], thi
 	
 The advantage of this is that users do not need to understand the syntax for [[variables|Variables]] and their need for the leading `$` character.
 
-By specifying the appropriate block for the `functionResolver`, you can process these functions as if they were variables.  The [Demo in the repository](https://github.com/davedelong/DDMathParser/blob/master/Demo/DemoController.m#L48) contains an example of a function resolver.
+By specifying the appropriate block for the `functionResolver`, you can process these functions as if they were variables.  The [Demo in the repository](https://github.com/davedelong/DDMathParser/blob/master/Demo/DemoController.m#L48) contains an example of a function resolver.  Alternatively, you could simply specify that unknown functions should be resolved as variables, and specify a the value through the variables dictionary or via the variable resolver.
 
 ### Variable Resolution
 

@@ -36,13 +36,18 @@ The exception to this are three special functions that are special cased in thei
 - `$0xdeadbeef`
 - `$π`
 
+In addition, variables may also be quoted strings:
+
+- `'a'`
+- `"hello"`
+- `'\''`
+- `"Inigo Montoya"`
+
 ## Operators
 
 [[Operators]] are pretty much all other characters in the string.
 
 Parentheses are parsed as operator tokens, even though they are not listed as part of the built-in operators.  Parentheses used to denote order of operations and functions arguments are eliminated during [[term grouping]].
-
-Any character not recognized as an operator will result in an error, and parsing will be aborted.
 
 ## Regarding Whitespace
 

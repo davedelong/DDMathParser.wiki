@@ -8,3 +8,9 @@ When you figure out what the value is supposed to be, you can pass it along in t
     NSLog(@"%@", [[DDMathEvaluator defaultMathEvaluator] evaluateString:math withSubstitutions:variableSubstitutions]); //logs "42"
     
 Variables are denoted in the source string as beginning with `$` and can contain numbers or letters.  They are case **sensitive**.  (`$a` is not the same as `$A`)
+
+Variables can also be indicated by wrapping characters in single- or double quotes, like so:
+
+	NSString *math = @"6 * 'a'";
+	
+These "string" variables are also case sensitive.

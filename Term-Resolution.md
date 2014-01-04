@@ -1,8 +1,6 @@
 After [[grouping tokens into terms|Term-Grouping]], the terms are resolved.
 
-Resolution is the process during which the final order of operations is determined.  The process is quite simple:
-
-First, the root group term is asked to resolve itself.
+Resolution is the process during which the final order of operations is determined.  The process is quite simple: the root group term is asked to resolve itself.
 
 It does this by iterating all of its subterms and finding the indexes of the operators with the highest [[precedence|Operator Precedence]].  If multiple operators match, then one of the operators will be picked, depending on the [[associativity|Operator Associativity]] of the operator.  (If the operator is left associative, then the leftmost occurrence is chosen.  If the operator is right associative, then the rightmost occurrence is chosen.)
 

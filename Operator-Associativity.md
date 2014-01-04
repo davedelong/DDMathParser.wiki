@@ -9,7 +9,7 @@ If you want this operator (or any binary operator) to be parsed with specific as
     NSError *error = nil;
     DDExpression *e = [parser parsedExpressionWithError:&error];
    
-All binary operators can have their associativity changed this way.  If you want to change the associativity of an operator for all future parsings, you can use the class methods on `DDParser` to do so.  For example:
+Most binary operators can have their associativity changed this way.  If you want to change the associativity of an operator for all future parsings, you can use the class methods on `DDParser` to do so.  For example:
 
     NSLog(@"%@", [@"1 - 2 - 3" numberByEvaluatingString]); //logs -4
     [DDParser setDefaultAdditionAssociativity:DDOperatorAssociativityRight];

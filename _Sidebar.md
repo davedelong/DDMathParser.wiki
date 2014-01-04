@@ -13,10 +13,10 @@
 
 - [[Adding New Functions]]
 - [[Adding New Operators]]
+- [[Rewriting Expressions]]
 - [[Implicit Multiplication]]
 - [[Argumentless Functions]]
 - [[Operator Associativity]]
-- [[Rewriting Expressions]]
 
 **Internal Stuff**
 
@@ -27,4 +27,3 @@
 - [[Evaluating Expressions|The Math Evaluator]]
 - [[Rewrite Rules]]
 - [[Operator Precedence]]
-- [[Adding New Operators]]

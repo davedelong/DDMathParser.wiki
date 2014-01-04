@@ -1,17 +1,17 @@
 Expression Rewriting is the ability for expressions like `3 * $a / $a` to be rewritten as `3` without ever knowing what the value of `$a` is.  (See more info about rewriting [on Wikipedia](http://en.wikipedia.org/wiki/Rewriting))
 
-`DDMathEvaluator` has two methods related to expression rewriting:
+`DDExpressionRewriter` has two methods related to expression rewriting:
 
-- `-expressionByRewritingExpression:`
+- `-expressionByRewritingExpression:withEvaluator:`
 - `-addRewriteRule:forExpressionsMatchingTemplate:condition:`
 
-The first method, `expressionByRewritingExpression:` is the primary gateway.  When handed a `DDExpression`, it will analyze it and attempt to make as many changes to the expression as possible.  It is conceivable that there may be rewriting rules that produce infinite loops, in which case `DDMathEvaluator` will abort the writing after a finite number of attempts.
+The first method, `expressionByRewritingExpression:withEvaluator` is the primary gateway.  When handed a `DDExpression`, it will analyze it and attempt to make as many changes to the expression as possible.  It is conceivable that there may be rewriting rules that produce infinite loops, in which case `DDExpressionRewriter` will abort the writing after a finite number of attempts.
 
 The second method allows you to define your own rewriting rules at runtime.  The first parameter dictates what the returned expression will look like.  The second parameter describes when the rule should be applied.  For example, your code may describe this rule:
 
     NSString *template = @"pow(__exp1, 2)";
     NSString *pattern = @"__exp1 * __exp1";
-    [[DDMathEvaluator defaultMathEvaluator] addRewriteRule:pattern forExpressionsMatchingTemplate:template condition:nil];
+    [[DDExpressionRewriter defaultRewriter] addRewriteRule:pattern forExpressionsMatchingTemplate:template condition:nil];
     
 Now, whenever the evaluator sees an expression of the form `pow([anything], 2)`, it'll replace it with `[anything] * [anything]`.  Notice how the `__exp1` symbol is used both in the template and the replacement pattern.  Wherever `__exp1` is seen in the pattern, it'll be replaced with the appropriate expression extracted from the original expression.
 

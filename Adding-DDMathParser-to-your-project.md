@@ -4,15 +4,10 @@ Alternatively, you can add DDMathParser as a submodule to your git repository, w
 
 ## Compatibility
 
-### Supported OS versions:
+### Supported OS versions
 
-- iOS 5 and later
-- OS X 10.7 and later
+DDMathParser has been tested using Xcode 5, OS X 10.9, and iOS 7.  No effort has been made to maintain backwards compatibility with previous releases of the OS or tools.  If it works, yay.
 
 ### Memory management modes
 
-`DDMathParser` is compatible with all memory management models (MRC, ARC, and GC) from a single code base.  It is unnecessary to use the ARC migration tool.
-
-### Compilers
-
-`DDMathParser` has been tested with the latest versions of the Clang compilers.  It no longer supports GCC.
+DDMathParser must be compiled with ARC.

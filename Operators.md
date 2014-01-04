@@ -106,12 +106,12 @@ DDMathParser recognizes all common mathematical operators:
     <td>greater than</td>
 </tr>
 <tr>
-    <td><code>&lt;=</code>&nbsp;or&nbsp;<code>&le;</code></td>
+    <td><code>&lt;=</code>&nbsp;or&nbsp;<code>=&lt;</code>&nbsp;or&nbsp;<code>&le;</code>&nbsp;or&nbsp;<code>&#226f;</code></td>
     <td><code>l_ltoe</code></td>
     <td>less than or equal</td>
 </tr>
 <tr>
-    <td><code>&gt;=</code>&nbsp;or&nbsp;<code>&ge;</code></td>
+    <td><code>&gt;=</code>&nbsp;or&nbsp;<code>=&gt;</code>&nbsp;or&nbsp;<code>&ge;</code>&nbsp;or&nbsp;<code>&#226e;</code></td>
     <td><code>l_gtoe</code></td>
     <td>greater than or equal</td>
 </tr>
