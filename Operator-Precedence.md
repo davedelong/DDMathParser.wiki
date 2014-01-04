@@ -1,4 +1,4 @@
-Operator precedence refers to the order in which operators should be evaluated.  Precedence is defined via a property on the `_DDOperatorInfo` objects.  These objects encapsulate an operator: what token represents it, the function it resolves to, the default associativity of the operator, the arity, and so on.
+Operator precedence refers to the order in which operators should be evaluated.  Precedence is defined via a private property on the `DDMathOperator` objects.  These objects encapsulate an operator: what token represents it, the function it resolves to, the default associativity of the operator, the arity, and so on.
     
 Parentheses produce the highest precedence.  Thus, expressions inside parentheses should be evaluated before anything else.
 

@@ -12,6 +12,7 @@
 **Advanced Stuff**
 
 - [[Adding New Functions]]
+- [[Adding New Operators]]
 - [[Implicit Multiplication]]
 - [[Argumentless Functions]]
 - [[Operator Associativity]]
