@@ -11,7 +11,7 @@ The second method allows you to define your own rewriting rules at runtime.  The
 
     NSString *template = @"pow(__exp1, 2)";
     NSString *pattern = @"__exp1 * __exp1";
-    [[DDMathEvaluator sharedMathEvaluator] addRewriteRule:pattern forExpressionsMatchingTemplate:template condition:nil];
+    [[DDMathEvaluator defaultMathEvaluator] addRewriteRule:pattern forExpressionsMatchingTemplate:template condition:nil];
     
 Now, whenever the evaluator sees an expression of the form `pow([anything], 2)`, it'll replace it with `[anything] * [anything]`.  Notice how the `__exp1` symbol is used both in the template and the replacement pattern.  Wherever `__exp1` is seen in the pattern, it'll be replaced with the appropriate expression extracted from the original expression.
 
@@ -38,7 +38,7 @@ But it will not match these:
     
 Replacement patterns do not need to contain any of the special symbols.  For example:
 
-    [[DDMathEvaluator sharedMathEvaluator] addRewriteRule:@"0" forExpressionsMatchingTemplate:@"__exp1 - __exp1" condition:nil];
+    [[DDMathEvaluator defaultMathEvaluator] addRewriteRule:@"0" forExpressionsMatchingTemplate:@"__exp1 - __exp1" condition:nil];
     
 However, any symbol used in the replacement pattern *must* be used in the template.  Failure to do so will likely cause a crash.
 

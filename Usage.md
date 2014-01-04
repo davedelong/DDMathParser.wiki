@@ -7,7 +7,7 @@ There are several ways to evaluate strings, depending on how much customization 
 
     NSLog(@"%@", [@"1 + 2" numberByEvaluatingString]);
     
-Useful for the simplest evaluations (ie, no [[variables]]).  Uses the `[DDMathEvaluator sharedMathEvaluator]` and all functions registered with it.
+Useful for the simplest evaluations (ie, no [[variables]]).  Uses the `[DDMathEvaluator defaultMathEvaluator]` and all functions registered with it.
 
 ### NSString with substitutions
 
@@ -20,7 +20,7 @@ Also:
     NSError *error = nil;
     NSLog(@"%@", [@"1 + $a" numberByEvaluatingStringWithSubstitutions:s error:&error]);
     
-Useful for specifying variable substitutions.  Uses the default `[DDMathEvaluator sharedMathEvaluator]`.
+Useful for specifying variable substitutions.  Uses the default `[DDMathEvaluator defaultMathEvaluator]`.
     
 ### DDExpression
 
@@ -32,7 +32,7 @@ Useful for specifying variable substitutions or a custom evaluator.
 
 ### [[DDMathEvaluator|The Math Evaluator]]
 
-    DDMathEvaluator *eval = [DDMathEvaluator sharedMathEvaluator];
+    DDMathEvaluator *eval = [DDMathEvaluator defaultMathEvaluator];
     NSLog(@"%@", [eval evaluateString:@"1 + 2" withSubstitutions:nil]);
     
 Useful for specifying variable substitutions, a custom evaluator, or changing the angle measurement mode.
