@@ -35,3 +35,5 @@ Some function names are really long, like `hacovercosin`. You can use the `regis
     evaluator.registerAlias("hcvcs", forFunctionName: "hacovercosin")
     
 Now this `Evaluator` would be able to evaluate `hcvcs(42)`.
+
+You cannot register aliases on the default `Evaluator` instance.
