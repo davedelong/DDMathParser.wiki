@@ -14,7 +14,7 @@
 
 - [[Advanced Usage]]
 - [[Advanced Operators]]
-
+- [[Advanced Functions]]
 - [[Dynamic Resolution|Advanced Dynamic Resolution]]
 
 - [[Adding New Functions]]
