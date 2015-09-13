@@ -12,17 +12,14 @@
 
 **Advanced**
 
-- [[Advanced Usage]]
-- [[Advanced Operators]]
-- [[Advanced Functions]]
+- [[Advanced Usage|Advanced Usage]]
+- [[Advanced Operators|Advanced Operators]]
+- [[Advanced Functions|Advanced Functions]]
 - [[Dynamic Resolution|Advanced Dynamic Resolution]]
-
-- [[Adding New Functions]]
-- [[Adding New Operators]]
-- [[Rewriting Expressions]]
-- [[Implicit Multiplication]]
-- [[Argumentless Functions]]
-- [[Operator Associativity]]
+- [[Implicit Multiplication|Advanced Implicit Multiplication]]
+- [[Argumentless Functions|Advanced Argumentless Functions]]
+- [[Rewriting Expressions|Advanced Rewriting Expressions]]
+- [[Operator Associativity|Advanced Operator Associativity]]
 
 **Internals**
 
