@@ -1,15 +1,21 @@
 ## [[DDMathParser|Home]]
 
-**Basic Stuff**
+**Basics**
+
+- [[Installing|Basic Installing]]
+- [[Usage|Basic Usage]]
+- [[Operators|Basic Operators]]
+- [[Functions|Basic Functions]]
+- [[Variables|Basic Variables]]
+- [[Errors|Basic Errors]]
 
 - [[Adding DDMathParser to your project]]
 - [[Apps Using DDMathParser|Apps]]
-- [[Built-in Operators|Operators]]
-- [[Built-in Functions]]
-- [[Usage]]
-- [[Variables]]
 
-**Advanced Stuff**
+**Advanced**
+
+- [[Advanced Usage]]
+- [[Dynamic Resolution|Advanced Dynamic Resolution]]
 
 - [[Adding New Functions]]
 - [[Adding New Operators]]
@@ -18,7 +24,7 @@
 - [[Argumentless Functions]]
 - [[Operator Associativity]]
 
-**Internal Stuff**
+**Internals**
 
 - [[Tokenizing]]
 - [[Term Grouping]]

@@ -2,136 +2,141 @@ DDMathParser recognizes all common mathematical operators:
 
 <table>
 <tr>
-    <th>Operator</th>
-    <th>Function</th>
-    <th>Description</th>
+	<th>Operator</th>
+	<th>Function</th>
+	<th>Description</th>
 </tr>
 <tr>
-    <th colspan=3 align="center">Standard Operators</th>
+	<th colspan=3 align="center">Standard Operators</th>
 </tr>
 <tr>
-    <td><code>+</code></td>
-    <td><code>add</code></td>
-    <td>addition and unary positive</td>
+	<td><code>+</code></td>
+	<td><code>add</code></td>
+	<td>addition and unary positive</td>
 </tr>
 <tr>
-    <td><code>-</code>&nbsp;or&nbsp;<code>&minus;</code></td>
-    <td><code>subtract</code>&nbsp;and&nbsp;<code>negate</code></td>
-    <td>subtraction and negation</td>
+	<td><code>-</code>&nbsp;or&nbsp;<code>&minus;</code></td>
+	<td><code>subtract</code>&nbsp;and&nbsp;<code>negate</code></td>
+	<td>subtraction and negation</td>
 </tr>
 <tr>
-    <td><code>*</code>&nbsp;or&nbsp;<code>&times;</code></td>
-    <td><code>multiply</code></td>
-    <td>multiplication</td>
+	<td><code>*</code>&nbsp;or&nbsp;<code>&times;</code></td>
+	<td><code>multiply</code></td>
+	<td>multiplication</td>
 </tr>
 <tr>
-    <td><code>/</code>&nbsp;or&nbsp;<code>&divide;</code></td>
-    <td><code>divide</code></td>
-    <td>division</td>
+	<td><code>/</code>&nbsp;or&nbsp;<code>&divide;</code></td>
+	<td><code>divide</code></td>
+	<td>division</td>
 </tr>
 <tr>
-    <td><code>%</code></td>
-    <td><code>mod</code>&nbsp;or&nbsp;<code>percent</code></td>
-    <td>modulus or a percentage of a value</td>
+	<td><code>%</code></td>
+	<td><code>mod</code>&nbsp;or&nbsp;<code>percent</code></td>
+	<td>modulus or a percentage of a value</td>
 </tr>
 <tr>
-    <td><code>!</code></td>
-    <td><code>factorial</code></td>
-    <td>factorial</td>
+	<td><code>!</code></td>
+	<td><code>factorial</code></td>
+	<td>factorial</td>
 </tr>
 <tr>
-    <td><code>**</code></td>
-    <td><code>pow</code></td>
-    <td>exponentiation</td>
+	<td><code>!!</code></td>
+	<td><code>factorial2</code></td>
+	<td>double factorial</td>
 </tr>
 <tr>
-    <td><code>º</code>&nbsp;or&nbsp;<code>&deg;</code></td>
-    <td><code>dtor</code></td>
-    <td>converts the value to radians</td>
+	<td><code>**</code></td>
+	<td><code>pow</code></td>
+	<td>exponentiation</td>
 </tr>
 <tr>
-    <th colspan=3 align="center">Bitwise Operators</th>
+	<td><code>º</code>&nbsp;or&nbsp;<code>&deg;</code></td>
+	<td><code>dtor</code></td>
+	<td>converts the value to radians</td>
 </tr>
 <tr>
-    <td><code>&</code></td>
-    <td><code>and</code></td>
-    <td>bitwise and</td>
+	<th colspan=3 align="center">Bitwise Operators</th>
 </tr>
 <tr>
-    <td><code>|</code></td>
-    <td><code>or</code></td>
-    <td>bitwise or</td>
+	<td><code>&</code></td>
+	<td><code>and</code></td>
+	<td>bitwise and</td>
 </tr>
 <tr>
-    <td><code>^</code></td>
-    <td><code>xor</code></td>
-    <td>bitwise xor</td>
+	<td><code>|</code></td>
+	<td><code>or</code></td>
+	<td>bitwise or</td>
 </tr>
 <tr>
-    <td><code>~</code></td>
-    <td><code>not</code></td>
-    <td>bitwise not</td>
+	<td><code>^</code></td>
+	<td><code>xor</code></td>
+	<td>bitwise xor</td>
 </tr>
 <tr>
-    <td><code>&lt;&lt;</code></td>
-    <td><code>lshift</code></td>
-    <td>bitwise left shift</td>
+	<td><code>~</code></td>
+	<td><code>not</code></td>
+	<td>bitwise not</td>
 </tr>
 <tr>
-    <td><code>&gt;&gt;</code></td>
-    <td><code>rshift</code></td>
-    <td>bitwise right shift</td>
+	<td><code>&lt;&lt;</code></td>
+	<td><code>lshift</code></td>
+	<td>bitwise left shift</td>
 </tr>
 <tr>
-    <th colspan=3 align="center">Comparison Operators</th>
+	<td><code>&gt;&gt;</code></td>
+	<td><code>rshift</code></td>
+	<td>bitwise right shift</td>
 </tr>
 <tr>
-    <td><code>==</code>&nbsp;or&nbsp;<code>=</code></td>
-    <td><code>l_eq</code></td>
-    <td>equal</td>
+	<th colspan=3 align="center">Comparison Operators</th>
 </tr>
 <tr>
-    <td><code>!=</code></td>
-    <td><code>l_neq</code></td>
-    <td>not equal</td>
+	<td><code>==</code>&nbsp;or&nbsp;<code>=</code></td>
+	<td><code>l_eq</code></td>
+	<td>equal</td>
 </tr>
 <tr>
-    <td><code>&lt;</code></td>
-    <td><code>l_lt</code></td>
-    <td>less than</td>
+	<td><code>!=</code></td>
+	<td><code>l_neq</code></td>
+	<td>not equal</td>
 </tr>
 <tr>
-    <td><code>&gt;</code></td>
-    <td><code>l_gt</code></td>
-    <td>greater than</td>
+	<td><code>&lt;</code></td>
+	<td><code>l_lt</code></td>
+	<td>less than</td>
 </tr>
 <tr>
-    <td><code>&lt;=</code>&nbsp;or&nbsp;<code>=&lt;</code>&nbsp;or&nbsp;<code>&le;</code>&nbsp;or&nbsp;<code>&#226f;</code></td>
-    <td><code>l_ltoe</code></td>
-    <td>less than or equal</td>
+	<td><code>&gt;</code></td>
+	<td><code>l_gt</code></td>
+	<td>greater than</td>
 </tr>
 <tr>
-    <td><code>&gt;=</code>&nbsp;or&nbsp;<code>=&gt;</code>&nbsp;or&nbsp;<code>&ge;</code>&nbsp;or&nbsp;<code>&#226e;</code></td>
-    <td><code>l_gtoe</code></td>
-    <td>greater than or equal</td>
+	<td><code>&lt;=</code>&nbsp;or&nbsp;<code>=&lt;</code>&nbsp;or&nbsp;<code>&le;</code>&nbsp;or&nbsp;<code>&#226f;</code></td>
+	<td><code>l_ltoe</code></td>
+	<td>less than or equal</td>
 </tr>
 <tr>
-    <th colspan=3 align="center">Logical Operators</th>
+	<td><code>&gt;=</code>&nbsp;or&nbsp;<code>=&gt;</code>&nbsp;or&nbsp;<code>&ge;</code>&nbsp;or&nbsp;<code>&#226e;</code></td>
+	<td><code>l_gtoe</code></td>
+	<td>greater than or equal</td>
 </tr>
 <tr>
-    <td><code>&&</code>&nbsp;or&nbsp;<code>&and;</code></td>
-    <td><code>l_and</code></td>
-    <td>logical and</td>
+	<th colspan=3 align="center">Logical Operators</th>
 </tr>
 <tr>
-    <td><code>||</code>&nbsp;or&nbsp;<code>&or;</code></td>
-    <td><code>l_or</code></td>
-    <td>logical or</td>
+	<td><code>&&</code>&nbsp;or&nbsp;<code>&and;</code></td>
+	<td><code>l_and</code></td>
+	<td>logical and</td>
 </tr>
 <tr>
-    <td><code>!</code>&nbsp;or&nbsp;<code>&not;</code></td>
-    <td><code>l_not</code></td>
-    <td>logical not</td>
+	<td><code>||</code>&nbsp;or&nbsp;<code>&or;</code></td>
+	<td><code>l_or</code></td>
+	<td>logical or</td>
+</tr>
+<tr>
+	<td><code>!</code>&nbsp;or&nbsp;<code>&not;</code></td>
+	<td><code>l_not</code></td>
+	<td>logical not</td>
 </tr>
 </table>
 

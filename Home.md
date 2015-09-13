@@ -1,6 +1,6 @@
 `DDMathParser` makes it easy to parse a `String` and evaluate it as a mathematical expression.
 
-While `NSExpression` can satisfy simple needs, it is comparatively limited. It does not support some of the key features of `DDMathParser`, such as:
+While [`NSExpression`]() and [`GCMathPaser`](http://apptree.net/parser.html) can satisfy simple needs, they are comparatively limited. They do not support some of the key features of `DDMathParser`, such as:
 
 - accessing intermediate representations
 - defining custom functions
@@ -12,3 +12,10 @@ While `NSExpression` can satisfy simple needs, it is comparatively limited. It d
 - recognizing unicode characters such as `²` or `½`
 
 `DDMathParser` gives you all of these things and more.
+
+## Requirements
+
+- Xcode 7
+- Mac OS X 10.9+
+- iOS 8.0+
+- watchOS 2.0+
