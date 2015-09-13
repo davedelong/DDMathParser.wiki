@@ -8,8 +8,6 @@
 - [[Functions|Basic Functions]]
 - [[Variables|Basic Variables]]
 - [[Errors|Basic Errors]]
-
-- [[Adding DDMathParser to your project]]
 - [[Apps Using DDMathParser|Apps]]
 
 **Advanced**
