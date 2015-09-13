@@ -13,6 +13,8 @@
 **Advanced**
 
 - [[Advanced Usage]]
+- [[Advanced Operators]]
+
 - [[Dynamic Resolution|Advanced Dynamic Resolution]]
 
 - [[Adding New Functions]]
