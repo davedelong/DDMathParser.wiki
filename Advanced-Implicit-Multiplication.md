@@ -46,9 +46,9 @@ We only need 2 tokens in order to recognize that two things are being implicitly
 
 ## Handling Operators
 
-Handling implicit multiplication when operator tokens are involved is tricky.  Under normal circumstances, an operator followed by an operator should not result in implicit multiplication.  For example, if you have "`1 + + 3`", this should be "`1 + 3`" (the second `+` being the unary positive, and is thus discarded).  It would be incorrect to insert a multiplier between the two `+` signs.
+Handling implicit multiplication when operator tokens are involved is tricky.  Under normal circumstances, an operator followed by an operator should not result in implicit multiplication.  For example, if you have `"1 + + 3"`, this should be `"1 + 3"` (the second `+` being the unary positive, and is thus discarded).  It would be incorrect to insert a multiplier between the two `+` signs.
 
-However, under other circumstances, you *do* want to insert a multipler.  The common case of "`(2)(3)`" should result in a multiplier being inserted in between to the inner two parentheses (which are both considered operators by the tokenizer).
+However, under other circumstances, you *do* want to insert a multipler.  The common case of `"(2)(3)"` should result in a multiplier being inserted in between to the inner two parentheses (which are both considered operators by the tokenizer).
 
 Thus, a multiplier is inserted in conjunction with operators if:
 
@@ -57,4 +57,4 @@ Thus, a multiplier is inserted in conjunction with operators if:
 
 ## Functions and Implicit multiplication
 
-A multiplier token is never inserted after a function token, because the rules of [[argumentless functions]] make it impossible for a function token to be followed by anything other than an opening parenthesis (an operator).
+A multiplier token is never inserted after a function token, because the rules of [[argumentless functions|Advanced Argumentless Functions]] make it impossible for a function token to be followed by anything other than an opening parenthesis (an operator).
