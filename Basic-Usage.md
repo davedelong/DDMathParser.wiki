@@ -6,7 +6,7 @@ All parsing and evaluation operations have [[the ability to produce errors|Basic
 
     let value = try "1 + 2".evaluate()
     
-The `evaluate()` method on `String` is intended for the most basic use-cases. While it does not "swallow" any errors, it offers very little in the way of customization. If your string contains [[variables]], you can optionally pass in a substitutions dictionary:
+The `evaluate()` method on `String` is intended for the most basic use-cases. While it does not "swallow" any errors, it offers very little in the way of customization. If your string contains [[variables|Basic Variables]], you can optionally pass in a substitutions dictionary:
 
     let value = try "$foo + 2".evaluate(["foo": 40])
     
