@@ -16,6 +16,7 @@
 - [[Advanced Operators|Advanced Operators]]
 - [[Advanced Functions|Advanced Functions]]
 - [[Dynamic Resolution|Advanced Dynamic Resolution]]
+- [[Localized Numbers|Advanced Localized Numbers]]
 - [[Implicit Multiplication|Advanced Implicit Multiplication]]
 - [[Argumentless Functions|Advanced Argumentless Functions]]
 - [[Rewriting Expressions|Advanced Rewriting Expressions]]
