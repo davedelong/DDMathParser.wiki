@@ -2,6 +2,7 @@
 
 **Basics**
 
+- [[Features|Basic Features]]
 - [[Installing|Basic Installing]]
 - [[Usage|Basic Usage]]
 - [[Operators|Basic Operators]]
