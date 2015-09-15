@@ -1,9 +1,9 @@
 ### Features
 
-- interpreting strings as mathematical expressions
-- expression evaluation
-- parsing unicode fractions such as `½` or `⅞`
-- parsing superscripts as exponents: `2²`
+- [[interpreting strings as mathematical expressions|Basic Usage]]
+- [[expression evaluation|Basic Usage]]
+- [[parsing unicode fractions such as `½` or `⅞`|Advanced Unicode]]
+- [[parsing superscripts as exponents: `2²`|Advanced Unicode]]
 - [[localized numbers parsing|Advanced Localized Numbers]]
 - publicly accessible intermediate representations
 - [[descriptive error reporting|Basic Errors]]

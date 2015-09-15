@@ -18,6 +18,7 @@
 - [[Advanced Functions|Advanced Functions]]
 - [[Dynamic Resolution|Advanced Dynamic Resolution]]
 - [[Localized Numbers|Advanced Localized Numbers]]
+- [[Unicode Support|Advanced Unicode]]
 - [[Implicit Multiplication|Advanced Implicit Multiplication]]
 - [[Argumentless Functions|Advanced Argumentless Functions]]
 - [[Rewriting Expressions|Advanced Rewriting Expressions]]
