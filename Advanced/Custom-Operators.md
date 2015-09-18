@@ -1,5 +1,3 @@
-### Advanced Operators
-
 Creating a custom `OperatorSet` allows you to define custom operators and modify how existing operators are recognized. 
 
 #### Custom Operators

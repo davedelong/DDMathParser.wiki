@@ -1,5 +1,3 @@
-### Localized Numbers
-
 `DDMathParser` 2.0 adds support for parsing localized numbers. The most straight-forward way to parse a localized number is to pass the appropriate `NSLocale` into the `Expression` initializer.
 
 There are some caveats to be aware of when parsing localized numbers:

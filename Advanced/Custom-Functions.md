@@ -1,5 +1,3 @@
-### Custom Functions
-
 By default, `DDMathParser` will automatically recognize any "identifier" as a function, even if no such function is defined. For example, the following will happily become an `Expression` with no complaints:
 
     let e = try Expression(string: "foo() + bar() - baz() * bip()")

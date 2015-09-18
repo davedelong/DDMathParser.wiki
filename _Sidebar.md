@@ -2,30 +2,30 @@
 
 **Basics**
 
-- [[Features|Basic Features]]
-- [[Installing|Basic Installing]]
-- [[Usage|Basic Usage]]
-- [[Operators|Basic Operators]]
-- [[Functions|Basic Functions]]
-- [[Variables|Basic Variables]]
-- [[Errors|Basic Errors]]
+- [[Features|Features]]
+- [[Installing|Installing]]
+- [[Usage|Usage]]
+- [[Operators|Operators]]
+- [[Functions|Functions]]
+- [[Variables|Variables]]
+- [[Errors|Errors]]
 - [[Apps Using DDMathParser|Apps]]
 
 **Advanced**
 
-- [[Advanced Usage|Advanced Usage]]
-- [[Advanced Operators|Advanced Operators]]
-- [[Advanced Functions|Advanced Functions]]
-- [[Dynamic Resolution|Advanced Dynamic Resolution]]
-- [[Localized Numbers|Advanced Localized Numbers]]
-- [[Unicode Support|Advanced Unicode]]
-- [[Implicit Multiplication|Advanced Implicit Multiplication]]
-- [[Argumentless Functions|Advanced Argumentless Functions]]
-- [[Rewriting Expressions|Advanced Rewriting Expressions]]
+- [[Advanced Usage]]
+- [[Advanced Operators|Custom Operators]]
+- [[Advanced Functions|Custom Functions]]
+- [[Dynamic Resolution]]
+- [[Localized Numbers]]
+- [[Unicode Support|Unicode]]
+- [[Implicit Multiplication]]
+- [[Argumentless Functions]]
+- [[Rewriting Expressions]]
 
 **Internals**
 
-- [[Tokenizing]]
+- [[Tokenizing|Internal Tokenizing]]
 - [[Term Grouping]]
 - [[Term Resolution]]
 - [[Term Conversion]]

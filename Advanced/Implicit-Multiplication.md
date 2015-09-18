@@ -57,4 +57,4 @@ Thus, a multiplier is inserted in conjunction with operators if:
 
 ## Functions and Implicit multiplication
 
-A multiplier token is never inserted after a function token, because the rules of [[argumentless functions|Advanced Argumentless Functions]] make it impossible for a function token to be followed by anything other than an opening parenthesis (an operator).
+A multiplier token is never inserted after a function token, because the rules of [[argumentless functions|Argumentless Functions]] make it impossible for a function token to be followed by anything other than an opening parenthesis (an operator).
