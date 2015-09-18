@@ -1,4 +1,4 @@
-In addition to the functions defined by [[the standard operators|Basic Operators]], the following functions are available:
+In addition to the functions defined by [[the standard operators|Operators]], the following functions are available:
 
 Functions that take no parameters ("constant functions"):
 
