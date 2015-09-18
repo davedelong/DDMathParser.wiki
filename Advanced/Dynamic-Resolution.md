@@ -6,7 +6,7 @@ This protocol defines a single method:
 
     func overrideFunction(function: String, arguments: Array<Expression>, substitutions: Substitutions, evaluator: Evaluator) throws -> Double?
 
-This takes all of the same arguments as a [[custom function|Advanced Functions#Custom-Functions]], as well as the name of the function being evaluated. The return value of this method has the same semantics as the return value of a custom function: provide a `Double` if you can, `throw` an `ErrorType` if something goes wrong, and return `nil` to continue on with default handling.
+This takes all of the same arguments as a [[custom function|Custom Functions]], as well as the name of the function being evaluated. The return value of this method has the same semantics as the return value of a custom function: provide a `Double` if you can, `throw` an `ErrorType` if something goes wrong, and return `nil` to continue on with default handling.
 
 There are two important things to note about overriding functions:
 
