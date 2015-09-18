@@ -14,8 +14,8 @@
 **Advanced**
 
 - [[Advanced Usage]]
-- [[Advanced Operators|Custom Operators]]
-- [[Advanced Functions|Custom Functions]]
+- [[Custom Operators]]
+- [[Custom Functions]]
 - [[Dynamic Resolution]]
 - [[Localized Numbers]]
 - [[Unicode Support|Unicode]]
