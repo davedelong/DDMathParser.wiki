@@ -23,6 +23,6 @@ When evaluating with an `Evaluator`, you have access to most of the high-level c
 
     evaluator.angleMeasurementMode = .Degrees
 	
-Using an `Evaluator` also allows you to [[define your own functions|Custom Functions]], [[override existing functions|Dynamic Resolution#Overriding-Functions]], or [[dynamically resolve variable values|Dynamic Resolution#Variable-Resolution]].
+Using an `Evaluator` also allows you to [[define your own functions|Custom Functions]], [[override existing functions|Dynamic Resolution#overriding-functions]], or [[dynamically resolve variable values|Dynamic Resolution#variable-resolution]].
 
 To access the full range of customizability, including customizing the behavior of the `%` operator, defining your own operators, or adding new tokens for existing operators, you'll customize the creation of the `Expression` object itself. For more information, see the [[Advanced Usage]] page.
