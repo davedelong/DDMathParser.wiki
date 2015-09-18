@@ -30,7 +30,7 @@ Hexadecimal numbers are anything that matches this regular expression:
 
 ### Variables
 
-[[Variables|Basic Variables]] follow the same rules as identifiers, except that they must be prefixed with a "`$`" character.  Thus, the following are all legal variable names:
+[[Variables|Variables]] follow the same rules as identifiers, except that they must be prefixed with a "`$`" character.  Thus, the following are all legal variable names:
 
 - `$a`
 - `$_`
@@ -46,9 +46,9 @@ In addition, variables may also be quoted strings:
 
 ### Operators
 
-[[Operators|Basic Operators]] are pretty much all other characters in the string.
+[[Operators|Operators]] are pretty much all other characters in the string.
 
-Parentheses are parsed as operator tokens, even though they are not listed as part of the built-in operators.  Parentheses used to denote order of operations and functions arguments are eliminated during [[term grouping|Internal Grouping]].
+Parentheses are parsed as operator tokens, even though they are not listed as part of the built-in operators.  Parentheses used to denote order of operations and functions arguments are eliminated during [[term grouping|Grouping]].
 
 ### Identifiers
 
@@ -60,4 +60,4 @@ The exception to this are three special functions that are special cased in thei
 
 ### Regarding Whitespace
 
-Whitespace is seen as a *logical break* in the token stream.  That means that "`3 4`" will be parsed as the `3` token followed by the `4` token.  And because of the logic in recognizing [[implicit multiplication|Advanced Implicit Multiplication]], a multiplication operator will be injected into the stream.  Thus, "`3 4`" is recognized as "`3*4`", and evaluates to `12`.
+Whitespace is seen as a *logical break* in the token stream.  That means that "`3 4`" will be parsed as the `3` token followed by the `4` token.  And because of the logic in recognizing [[implicit multiplication|Implicit Multiplication]], a multiplication operator will be injected into the stream.  Thus, "`3 4`" is recognized as "`3*4`", and evaluates to `12`.
