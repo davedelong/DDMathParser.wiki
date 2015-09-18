@@ -1,6 +1,6 @@
 There are two of ways to evaluate strings, depending on how much customization you want to do.
 
-All parsing and evaluation operations have [[the ability to produce errors|Basic Errors]], so you must use Swift's [error handling mechanism](https://developer.apple.com/library/prerelease/ios/documentation/Swift/Conceptual/Swift_Programming_Language/ErrorHandling.html).
+All parsing and evaluation operations have [[the ability to produce errors|Errors]], so you must use Swift's [error handling mechanism](https://developer.apple.com/library/prerelease/ios/documentation/Swift/Conceptual/Swift_Programming_Language/ErrorHandling.html).
 
 ## Basic
 
