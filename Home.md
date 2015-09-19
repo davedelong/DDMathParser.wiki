@@ -1,6 +1,6 @@
 `DDMathParser` makes it easy to parse a `String` and evaluate it as a mathematical expression.
 
-While [`NSExpression`]() and [`GCMathPaser`](http://apptree.net/parser.htm) can satisfy simple needs, they are comparatively limited. They do not support some of the key features of `DDMathParser`, such as:
+While [`NSExpression`](https://developer.apple.com/library/ios/documentation/Cocoa/Reference/Foundation/Classes/NSExpression_Class/) and [`GCMathPaser`](http://apptree.net/parser.htm) can satisfy simple needs, they are comparatively limited. They do not support some of the key features of `DDMathParser`, such as:
 
 - accessing intermediate representations
 - defining custom functions
