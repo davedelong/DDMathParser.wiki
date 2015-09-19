@@ -25,7 +25,7 @@ Functions that take 1 parameter:
 - `floor()` - returns the passed parameter rounded down
 - The trigonometric functions:
   - `sin()`, `cos()`, `tan()`
-  - Their inverses (`asin`, `acos`, `atan`)
+  - Their inverses (`asin`, `acos`, `atan`, `atan2`)
   - Their reciprocals (`csc`, `sec`, `cotan`)
   - The reciprocals of the inverses (`acsc`, `asec`, `acotan`)
   - The hyperbolic variations of all the above functions (`sinh`, `cosh`, `tanh`, `asinh`, `acosh`, `atanh`, `csch`, `sech`, `cotanh`, `acsch`, `asech`, `acotanh`)
@@ -46,3 +46,5 @@ Functions that take > 1 parameter
 - `random()` - returns a random integer.  Can take 0, 1, or 2 parameters.  The first parameter (if given) is the lower bound of the random integer.  The second parameter (if given) is the upper bound of the random integer.
 - `nthroot()` - returns the n<sup>th</sup> root of a number.  For example, `nthroot(27,3)` returns the cube root of 27, or 3.
 - `l_if()` - takes 3 parameters. If the first parameter evaluates to a non-zero value, this evaluates to the value of the first parameter. Otherwise it evaluates to the value of the second parameter.
+
+By default, functions are *case insensitive*, which means `"sin(0)"` would be equivalent to `"SIN(0)"`
