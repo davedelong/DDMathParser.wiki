@@ -24,6 +24,7 @@
 - [[Rewriting Expressions]]
 - [[Rewrite Rules]]
 
+<!--
 **Internals**
 
 - [[Tokenizing|Internal Tokenizing]]
@@ -33,3 +34,4 @@
 - [[Evaluating Expressions|The Math Evaluator]]
 - [[Rewrite Rules]]
 - [[Operator Precedence]]
+-->
