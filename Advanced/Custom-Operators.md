@@ -14,6 +14,8 @@ Next, we want this operator to be evaluated at the same precedence as multiplica
 	
 Now we can use this `OperatorSet` when constructing an `Expression`, and the underlying tokenizer will recognize the `*+` operator.
 
+However, in order for `*+` to be correctly evaluated, we must *also* create a [[custom "muladd" function|Custom Functions]].
+
 #### Extending Existing Operators
 
 Sometimes you may want to define new ways to recognize existing operators. For example, let's say we wanted to also recognize the `>` (greater than) operator with the `≰` symbol ("neither less-than nor equal to").
