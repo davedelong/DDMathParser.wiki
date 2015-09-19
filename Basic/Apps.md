@@ -2,7 +2,7 @@
 
 Are you using DDMathParser in your app? Let me know and you'll be added to the list.
 
-| App | Company | Link) |
+| App | Company | Link |
 |-----|---------|------|
 | FormEntry | WidgetPress | [Link](http://widgetpress.com) |
 | Calculator HD+ | SmallTech | [Link](http://smallte.ch) |
