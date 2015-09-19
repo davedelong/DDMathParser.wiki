@@ -22,6 +22,7 @@
 - [[Implicit Multiplication]]
 - [[Argumentless Functions]]
 - [[Rewriting Expressions]]
+- [[Rewrite Rules]]
 
 **Internals**
 

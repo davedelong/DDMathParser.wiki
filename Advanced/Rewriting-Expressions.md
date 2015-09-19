@@ -1,40 +1,13 @@
 Expression Rewriting is the ability for expressions like `3 * $a / $a` to be rewritten as `3` without ever knowing what the value of `$a` is.  (See more info about rewriting [on Wikipedia](http://en.wikipedia.org/wiki/Rewriting))
 
-`DDExpressionRewriter` has two methods related to expression rewriting:
+`ExpressionRewriter` has two methods related to expression rewriting:
 
-- `-expressionByRewritingExpression:withEvaluator:`
-- `-addRewriteRule:forExpressionsMatchingTemplate:condition:`
+- `rewriteExpression(expression: Expression, substitutions: Substitutions, evaluator: Evaluator) -> Expression`
+- `addRule(rule: RewriteRule)`
 
-The first method, `expressionByRewritingExpression:withEvaluator` is the primary gateway.  When handed a `DDExpression`, it will analyze it and attempt to make as many changes to the expression as possible.  It is conceivable that there may be rewriting rules that produce infinite loops, in which case `DDExpressionRewriter` will abort the writing after a finite number of attempts.
+The first method is the primary gateway.  When handed an `Expression`, it will analyze it and attempt to make as many changes to the expression as possible.  It is conceivable that there may be rewriting rules that produce infinite loops, in which case `ExpressionRewriter` will abort the writing after a finite number of attempts.
 
-The second method allows you to define your own rewriting rules at runtime.  The first parameter dictates what the returned expression will look like.  The second parameter describes when the rule should be applied.  For example, your code may describe this rule:
-
-    NSString *template = @"pow(__exp1, 2)";
-    NSString *pattern = @"__exp1 * __exp1";
-    [[DDExpressionRewriter defaultRewriter] addRewriteRule:pattern forExpressionsMatchingTemplate:template condition:nil];
-    
-Now, whenever the evaluator sees an expression of the form `pow([anything], 2)`, it'll replace it with `[anything] * [anything]`.  Notice how the `__exp1` symbol is used both in the template and the replacement pattern.  Wherever `__exp1` is seen in the pattern, it'll be replaced with the appropriate expression extracted from the original expression.
-
-The rewrite rules look for certain symbols in the template and replacement pattern.  They are:
-
-- `__num*` - any numeric literal
-- `__func*` - any function
-- `__var*` - any variable
-- `__exp*` - any expression
-
-The rewrite rule will make sure that all of the expressions in the source expression match the rule exactly before proceding.  For example, if we have the rewrite rule of:
-
-    __exp1 * __exp1 * __exp1 => pow(__exp1, 3)
-    
-This will match these expressions:
-
-    sin(π) * sin(π) * sin(π)
-    (1+1) * (1+1) * (1+1)
-    
-But it will not match these:
-
-    sin(π) * sin(π) * cos(π)
-    (1+1) * (1+1) * (0+2)
+The second method allows you to define your own rewriting rules at runtime; it takes a [[`RewriteRule`|Rewrite Rules]] value.
     
 Replacement patterns do not need to contain any of the special symbols.  For example:
 
