@@ -15,7 +15,7 @@ While [`NSExpression`](https://developer.apple.com/library/ios/documentation/Coc
 
 ## Requirements
 
-- Xcode 7
+- Xcode 8
 - Mac OS X 10.9+
 - iOS 8.0+
 - watchOS 2.0+
