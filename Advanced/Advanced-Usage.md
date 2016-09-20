@@ -4,7 +4,7 @@
 
 An `Expression` is simply created using the `init(string:)` initializer:
 
-    let expression = try Expression(estring: "1 + 2")
+    let expression = try Expression(string: "1 + 2")
     
 In addition to the `String` parameter, you may optionally supply a set of [[operators|Operators]] to use, as well as custom [[token resolution options|Internal Token Resolution]].
 
